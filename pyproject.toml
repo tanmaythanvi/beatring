@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beatring"
+version = "0.1.0"
+description = "Turn a song and a picture into a video with a ring of bars that follows the music"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["colorthief", "librosa", "moviepy>=2", "numpy", "Pillow", "scipy", "tqdm"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+beatring = "beatring.cli:main"
+
+[tool.setuptools]
+packages = ["beatring"]
